@@ -1,0 +1,71 @@
+h1 {
+    color:#c8edf4;
+    display: flex;
+    justify-content: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body {
+    background-color:#fbfbfb;
+    top: 50px;
+    
+}
+
+p {
+    color: rgb(16, 32, 54);
+    display: block;
+    
+}
+.estructura {
+    justify-content: center;
+    padding: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+
+
+    
+}
+
+form {
+    align-items:center;
+    justify-content: center;
+}
+
+p {
+    font-size: 20px;
+}
+
+input{
+    box-shadow: 50;
+    width: 300px;
+    padding: 9px;;
+}
+::placeholder {
+    color: rgb(255, 255, 255);
+}
+button {
+    color: rgb(255, 255, 255);
+    background-color:#090530;
+}
+
+.titulo {
+    background-color: #1481bb;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    position: fixed;
+    right: 0;
+    width: 100%;
+}
+
+footer {
+    color:#132120;
+    display: flex;
+    justify-content: center;
+    position: absolute; bottom: 0; width: 100%;
+
+}
+#terminos {
+    display: flex;
+    justify-content: space-around;
+
+}
